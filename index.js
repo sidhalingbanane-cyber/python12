@@ -1,0 +1,1 @@
+console.logo("i am inside js");
